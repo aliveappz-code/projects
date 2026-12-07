@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RetroPod Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE formal document, read by app users and Google reviewers
+   IDEA the leaflet folded inside a music player's box: one clear map of where data goes, then plain sections
+   PICTURE three lanes: your phone, your own music server, Google AdMob, with what each receives; we receive nothing
+   COLOUR white ground, ink, one violet from the app icon, soft lane tints; night is deep ink with the same violet
+   TYPE Outfit 700 headings + Inter text
+   LAYOUT title and summary on top, data map full width, then one reading column with section links */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0d16);--ink:light-dark(#17131f,#ecebf3);--soft:light-dark(#5d5868,#a7a3b4);--line:light-dark(#e6e3ee,#2a2636);--violet:light-dark(#6a2ad8,#b48cff);--lane:light-dark(#f6f3fd,#191523);--lane2:light-dark(#fdf1f7,#21141c);--lane3:light-dark(#eef6ff,#121a26)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1040px;margin:0 auto}
+header .top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center}
+header img{width:84px;height:84px;border-radius:22px;box-shadow:0 8px 24px color-mix(in srgb,var(--violet) 30%,transparent)}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,5vw,46px);text-wrap:balance}
+.meta{color:var(--soft);margin:6px 0 0;font-size:15px}
+.lede{font-size:18px;max-width:68ch;margin:22px 0 0}
+.lede b{color:var(--violet)}
+.map{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.lane{border-radius:18px;padding:20px 20px 18px;border:1px solid var(--line);background:var(--lane)}
+.lane.srv{background:var(--lane3)}
+.lane.ads{background:var(--lane2)}
+.lane h3{font-size:19px;display:flex;gap:10px;align-items:center}
+.lane svg{width:30px;height:30px;flex:none}
+.lane p{margin:6px 0 10px;color:var(--soft);font-size:14.5px}
+.lane ul{margin:0;padding-left:18px;font-size:15px}
+.lane li{margin:3px 0}
+.none{margin-top:14px;border:1.5px dashed var(--violet);border-radius:14px;padding:12px 16px;display:flex;gap:12px;align-items:center;font-weight:600}
+.none span{color:var(--violet)}
+nav.scroll{display:flex;gap:8px;flex-wrap:nowrap;overflow-x:auto;padding:4px 0 14px;border-bottom:1px solid var(--line)}
+nav.scroll a{flex:none;font-size:14px;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+nav.scroll a:hover,nav.scroll a:focus-visible{border-color:var(--violet);color:var(--violet);outline:none}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;background:var(--bg);z-index:2;padding-top:12px}}
+main .wrap{max-width:760px}
+section{padding:26px 0 6px;border-bottom:1px solid var(--line)}
+section:last-child{border-bottom:0}
+h2{font-size:24px;margin-bottom:10px}
+p{margin:10px 0}
+ul{padding-left:20px}
+li{margin:6px 0}
+a{color:var(--violet)}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--soft);font-size:14px}
+td:first-child{font-weight:600;white-space:nowrap}
+.mail{font-weight:600;white-space:nowrap}
+footer{color:var(--soft);font-size:14px}
+@media(max-width:760px){.map{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){header .top{grid-template-columns:minmax(0,1fr)}header img{width:68px;height:68px}table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0;white-space:normal}.stack td::before{content:attr(data-l);display:block;color:var(--soft);font-size:12.5px;font-weight:500}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap top">
+    <img src="icon.png" alt="RetroPod app icon">
+    <div>
+      <h1>RetroPod Privacy Policy</h1>
+      <p class="meta">Effective December 7, 2026 · Published by AliveAppz</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="lede">RetroPod plays music stored on your phone or on a music server you run yourself. <b>We do not run servers that receive your data, and we have no accounts.</b> The only third party involved is Google AdMob, which shows the ads that keep the app free.</p>
+    <div class="map" aria-label="Where your data goes">
+      <div class="lane">
+        <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="15" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="8.5" y="5" width="7" height="5" rx="1" fill="currentColor" opacity=".35"/></svg>Your phone</h3>
+        <p>Stays on the device</p>
+        <ul><li>Your music library index</li><li>Playlists, ratings, play counts</li><li>Settings, skins and unlocks</li><li>Music server login, encrypted</li></ul>
+      </div>
+      <div class="lane srv">
+        <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="3" y="14" width="18" height="6" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="7" cy="7" r="1.2" fill="currentColor"/><circle cx="7" cy="17" r="1.2" fill="currentColor"/></svg>Your music server</h3>
+        <p>Only if you connect one</p>
+        <ul><li>Your username and a one-time login token</li><li>Requests for songs, covers and lyrics</li><li>Sent directly from your phone</li></ul>
+      </div>
+      <div class="lane ads">
+        <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7 15l2.5-6 2.5 6M7.8 13h3.4M14 9v6h1.6a3 3 0 0 0 0-6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Google AdMob</h3>
+        <p>To show ads</p>
+        <ul><li>Advertising ID and device information</li><li>IP address and approximate location</li><li>Ad views, taps and diagnostics</li></ul>
+      </div>
+    </div>
+    <div class="none"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6 18 18 6" stroke="currentColor" stroke-width="2"/></svg><div><span>AliveAppz receives none of this.</span> No account, no analytics of our own, no copies of your music or library.</div></div>
+  </div>
+</header>
+
+<main class="band" style="padding-top:0">
+  <div class="wrap">
+    <nav class="scroll" aria-label="Sections">
+      <a href="#device">On your phone</a><a href="#server">Music servers</a><a href="#ads">Advertising</a><a href="#permissions">Permissions</a><a href="#children">Children</a><a href="#rights">Your choices</a><a href="#changes">Changes</a><a href="#contact">Contact</a>
+    </nav>
+
+    <section id="device">
+      <h2>Information kept on your phone</h2>
+      <p>To work as a music player, RetroPod saves the following in its private storage on your device. It is not sent to us or to anyone else.</p>
+      <ul>
+        <li>An index of the songs on your device: titles, artists, albums, genres, track numbers and file names, read through Android's media library so the app starts quickly.</li>
+        <li>Your playlists, star ratings, play counts, last playing queue and app settings.</li>
+        <li>Which skins and sound packs you have unlocked, and your best score in the Brick game.</li>
+        <li>If you connect a music server: its address, your username and your password. These are encrypted with a key held in the Android Keystore.</li>
+      </ul>
+      <p>Your music files are only read for playback. RetroPod never uploads, copies or changes them.</p>
+    </section>
+
+    <section id="server">
+      <h2>Your own music server</h2>
+      <p>You can optionally connect RetroPod to a Subsonic-compatible music server that you run or have access to, such as Navidrome. When you do:</p>
+      <ul>
+        <li>RetroPod connects directly from your phone to the address you enter. Nothing passes through our servers.</li>
+        <li>Your password is not sent. The app sends your username with a salted token made from your password, as the Subsonic standard specifies.</li>
+        <li>The server receives requests for your song list, audio streams, album covers and lyrics. How that server stores or uses this information is decided by whoever runs it.</li>
+        <li>Addresses beginning with http:// are allowed for servers on your home network. That traffic is not encrypted, so use https:// for any server you reach over the internet.</li>
+      </ul>
+      <p>Choosing Sign Out in Settings → Music Server deletes the saved login from your phone.</p>
+    </section>
+
+    <section id="ads">
+      <h2>Advertising</h2>
+      <p>RetroPod is free and shows ads through Google AdMob: a banner at the bottom of the screen, occasional full-screen ads, an ad when you return to the app, and optional rewarded videos that unlock skins and sound packs. Ads are muted so they don't interrupt your music.</p>
+      <p>Google's advertising SDK may collect and process the following, as described in Google's own disclosures:</p>
+      <table class="stack">
+        <thead><tr><th>Information</th><th>Purpose</th></tr></thead>
+        <tbody>
+          <tr><td data-l="Information">Advertising ID and device details</td><td data-l="Purpose">Showing and measuring ads, frequency capping, fraud prevention</td></tr>
+          <tr><td data-l="Information">IP address and approximate location</td><td data-l="Purpose">Choosing ads for your region, fraud prevention</td></tr>
+          <tr><td data-l="Information">Ad interactions</td><td data-l="Purpose">Counting views and taps, measuring ad performance</td></tr>
+          <tr><td data-l="Information">Diagnostics</td><td data-l="Purpose">Keeping the ad service working reliably</td></tr>
+        </tbody>
+      </table>
+      <p>If you are in the European Economic Area, the United Kingdom or Switzerland, RetroPod asks for your consent through Google's consent form before personalised ads are shown. You can change that choice at any time in Settings → Privacy Settings.</p>
+      <p>Learn more in <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
+    </section>
+
+    <section id="permissions">
+      <h2>Permissions RetroPod asks for</h2>
+      <table class="stack">
+        <thead><tr><th>Permission</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td data-l="Permission">Music and audio</td><td data-l="Why">To find and play the songs on your device</td></tr>
+          <tr><td data-l="Permission">Notifications</td><td data-l="Why">To show playback controls in the notification shade and on the lock screen</td></tr>
+          <tr><td data-l="Permission">Foreground service (media playback)</td><td data-l="Why">To keep music playing when the app is in the background</td></tr>
+          <tr><td data-l="Permission">Internet</td><td data-l="Why">To stream from your music server and to load ads</td></tr>
+          <tr><td data-l="Permission">Vibration</td><td data-l="Why">For the wheel's click haptics, which you can turn off</td></tr>
+          <tr><td data-l="Permission">Wake lock</td><td data-l="Why">To keep playback steady while the screen is off</td></tr>
+          <tr><td data-l="Permission">Advertising ID</td><td data-l="Why">Used by Google AdMob to show and measure ads</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="children">
+      <h2>Children</h2>
+      <p>RetroPod is not directed at children under 13, and we do not knowingly collect personal information from children. If you believe a child has provided personal information through the app, contact us and we will help.</p>
+    </section>
+
+    <section id="rights">
+      <h2>Your choices and your data</h2>
+      <ul>
+        <li><strong>Delete everything RetroPod saved:</strong> uninstall the app, or open Android Settings → Apps → RetroPod → Storage → Clear storage.</li>
+        <li><strong>Limit ad personalisation:</strong> in Android Settings → Privacy → Ads, delete or reset your advertising ID.</li>
+        <li><strong>Change your consent</strong> (EEA, UK, Switzerland): Settings → Privacy Settings inside RetroPod.</li>
+        <li><strong>Data held by Google</strong> for advertising is managed under Google's policies and tools, linked above.</li>
+      </ul>
+      <p>Because we do not hold your personal data, access or deletion requests to us usually have nothing to return, but you are always welcome to write to us.</p>
+    </section>
+
+    <section id="changes">
+      <h2>Changes to this policy</h2>
+      <p>If RetroPod starts handling data differently, we will update this page and its effective date before the change reaches the app.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Questions about privacy or about RetroPod: <a class="mail" href="mailto:aliveappz@gmail.com">aliveappz@gmail.com</a></p>
+      <footer><p>RetroPod is developed by AliveAppz.</p></footer>
+    </section>
+  </div>
+</main>
+</body>
+</html>
